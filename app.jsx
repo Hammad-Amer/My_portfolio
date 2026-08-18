@@ -90,9 +90,9 @@ function BgOrb() {
 /* ---------- Placeholder content ---------- */
 const DATA = {
   name: { first: "Hammad", last: "Amer" },
-  role: "AI, Full-Stack & Android Engineer",
+  role: "AI & Full-Stack Engineer",
   location: "Pakistan",
-  lede: "Software Engineer at the intersection of AI, Full-Stack and Android Development.",
+  lede: "Software Engineer at the intersection of AI and Full-Stack.",
   email: "hammadamer386@gmail.com",
   stats: [
     { num: "23", label: "Age" },
